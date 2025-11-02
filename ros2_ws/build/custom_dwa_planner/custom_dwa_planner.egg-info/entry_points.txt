@@ -1,0 +1,2 @@
+[console_scripts]
+dwa_node = custom_dwa_planner.dwa_node:main

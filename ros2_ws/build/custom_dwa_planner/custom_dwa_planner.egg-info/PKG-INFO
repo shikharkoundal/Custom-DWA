@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: custom_dwa_planner
+Version: 0.0.0
+Summary: Custom DWA local planner for TurtleBot3
+Maintainer: user
+Maintainer-email: user@todo.todo
+License: MIT
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary
